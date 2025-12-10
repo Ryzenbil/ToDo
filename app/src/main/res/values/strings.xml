@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Notes</string>
+    <string name="Prioritet">Приоритет</string>
+    <string name="highest">1</string>
+    <string name="middle">2</string>
+    <string name="lowest">3</string>
+    <string name="button_add_note">Добавить заметку</string>
+    <string-array name="day_of_week">
+        <item>Понедельник</item>
+        <item>Вторник</item>
+        <item>Cреда</item>
+        <item>Четверг</item>
+        <item>Пятница</item>
+        <item>Суббота</item>
+        <item>Воскресенье</item>
+    </string-array>
+</resources>
